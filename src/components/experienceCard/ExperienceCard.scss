@@ -1,0 +1,134 @@
+@import "../../_globalColor";
+
+.exp-item {
+  display: flex;
+  gap: 1.5rem;
+}
+
+/* ── Timeline column ─────────────────────────────────────────── */
+.exp-timeline {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  flex-shrink: 0;
+  width: 20px;
+  padding-top: 6px;
+}
+
+.exp-dot {
+  width: 14px;
+  height: 14px;
+  border-radius: 50%;
+  background: $buttonColor;
+  flex-shrink: 0;
+  box-shadow: 0 0 0 3px rgba(85, 25, 139, 0.15);
+}
+
+.exp-dot.dark {
+  background: $buttonHover;
+  box-shadow: 0 0 0 3px rgba(140, 67, 206, 0.25);
+}
+
+.exp-line {
+  flex: 1;
+  width: 2px;
+  min-height: 40px;
+  background: $lightBorder1;
+  margin-top: 8px;
+  margin-bottom: 0;
+}
+
+.exp-line.dark {
+  background: rgba(255, 255, 255, 0.1);
+}
+
+/* ── Content column ──────────────────────────────────────────── */
+.exp-body {
+  flex: 1;
+  padding-bottom: 2.5rem;
+}
+
+.exp-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin-bottom: 0.35rem;
+}
+
+.exp-company {
+  font-size: 20px;
+  font-weight: 700;
+  color: $titleColor;
+  margin: 0;
+}
+
+.exp-company.dark {
+  color: $textColorDark;
+}
+
+.exp-date {
+  font-size: 13px;
+  font-weight: 600;
+  color: $buttonColor;
+  background: rgba(85, 25, 139, 0.08);
+  padding: 3px 12px;
+  border-radius: 20px;
+  white-space: nowrap;
+}
+
+.exp-date.dark {
+  color: lighten($buttonHover, 15%);
+  background: rgba(140, 67, 206, 0.18);
+}
+
+.exp-role {
+  font-size: 15px;
+  font-weight: 600;
+  color: $cardSubtitle;
+  margin: 0 0 0.5rem;
+}
+
+.exp-role.dark {
+  color: rgba(255, 255, 255, 0.6);
+}
+
+.exp-desc {
+  font-size: 14px;
+  color: $cardSubtitle;
+  line-height: 1.65;
+  margin: 0 0 0.6rem;
+}
+
+.exp-desc.dark {
+  color: rgba(255, 255, 255, 0.55);
+}
+
+.exp-bullets {
+  margin: 0;
+  padding-left: 1.1rem;
+  list-style: disc;
+
+  li {
+    font-size: 13.5px;
+    color: $cardSubtitle;
+    line-height: 1.6;
+    margin-bottom: 3px;
+  }
+}
+
+.exp-bullets.dark li {
+  color: rgba(255, 255, 255, 0.5);
+}
+
+/* ── Responsive ──────────────────────────────────────────────── */
+@media (max-width: 768px) {
+  .exp-company {
+    font-size: 17px;
+  }
+
+  .exp-body {
+    padding-bottom: 2rem;
+  }
+}

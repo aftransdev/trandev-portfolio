@@ -1,0 +1,56 @@
+.project-title {
+  font-size: 52px;
+  font-weight: 400;
+  line-height: normal;
+}
+
+.startup-project-text img {
+  max-width: 100%;
+  height: auto;
+}
+
+.repo-cards-div-main {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(400px, 1fr));
+  gap: 1rem 1rem;
+}
+
+/* Add main container styling to reduce gaps */
+#opensource {
+  width: 90%;
+  padding: 10px 10px; /* Reduced padding */
+  margin: 0px auto;
+  margin-top: 0.25rem; /* Minimal margin */
+}
+
+/* Media Query */
+@media (max-width: 1380px) {
+  .project-title {
+    font-size: 40px;
+  }
+
+  #opensource {
+    margin-top: 0.5rem; /* Even smaller margin on medium screens */
+  }
+}
+
+@media (max-width: 768px) {
+  .project-title {
+    font-size: 30px;
+    text-align: center;
+  }
+
+  .repo-cards-div-main {
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  }
+
+  #opensource {
+    margin-top: 0.1rem; /* Minimal margin on mobile */
+    padding: 5px 10px; /* Reduced padding on mobile */
+  }
+
+  /* Eliminate top margin to reduce gap with previous section */
+  #opensource {
+    margin-top: 0 !important;
+  }
+}

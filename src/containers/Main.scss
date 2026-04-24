@@ -1,0 +1,90 @@
+@import "../_globalColor";
+
+.dark-mode {
+  background-color: $darkBackground;
+  color: white;
+  transition: 0.1s;
+}
+
+/* Additional dark mode text visibility improvements */
+.dark-mode h1,
+.dark-mode h2,
+.dark-mode h3,
+.dark-mode h4,
+.dark-mode h5,
+.dark-mode h6 {
+  color: $textColorDark !important;
+}
+
+.dark-mode p,
+.dark-mode span,
+.dark-mode div {
+  color: $textColorDark !important;
+}
+
+.dark-mode .subTitle {
+  color: rgba(255, 255, 255, 0.8) !important;
+}
+
+/* Consistent section spacing */
+.education-section,
+#opensource,
+.experience-container {
+  width: 90%;
+  margin: 0px auto;
+}
+
+/* Consistent spacing for all screen sizes */
+@media (max-width: 1200px) {
+  .education-section,
+  #opensource,
+  .experience-container {
+    width: 90%;
+    margin: 0px auto;
+  }
+}
+
+/* Mobile spacing optimizations */
+@media (max-width: 768px) {
+  /* Reduce gaps between sections on mobile */
+  .main,
+  .greet-main,
+  .education-section,
+  .experience-container,
+  .skills-container {
+    margin-top: 0.25rem !important;
+    padding: 3px 8px !important;
+  }
+
+  /* Consistent mobile spacing */
+  .education-section,
+  #opensource,
+  .experience-container {
+    padding: 5px 10px !important;
+  }
+
+  /* Reduce margins between elements within sections */
+  .education-section > *,
+  .experience-container > *,
+  .skills-container > * {
+    margin-bottom: 10px !important;
+  }
+
+  /* Ensure minimal spacing on very small screens */
+  @media (max-width: 480px) {
+    .main,
+    .greet-main,
+    .education-section,
+    .experience-container,
+    .skills-container {
+      margin-top: 0.1rem !important;
+      padding: 2px 5px !important;
+    }
+
+    .education-section,
+    #opensource,
+    .experience-container {
+      padding: 3px 8px !important;
+    }
+  }
+}

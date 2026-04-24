@@ -1,0 +1,160 @@
+@import "../../_globalColor";
+
+.testimonials-section {
+  width: 90%;
+  margin: 0 auto;
+  padding: 10px 10px 2rem;
+}
+
+.testimonials-heading {
+  font-size: 44px;
+  font-weight: 400;
+  margin-bottom: 1.5rem;
+  color: $titleColor;
+}
+
+.testimonials-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 1.5rem;
+}
+
+/* ── Card ────────────────────────────────────────────────────── */
+.t-card {
+  position: relative;
+  background: $lightBackground2;
+  border: 1px solid $lightBorder1;
+  border-radius: 14px;
+  padding: 2rem 1.75rem 1.5rem;
+  display: flex;
+  flex-direction: column;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.06);
+}
+
+.t-card.dark {
+  background: lighten($darkBackground, 4%);
+  border-color: rgba(255, 255, 255, 0.08);
+  box-shadow: none;
+}
+
+/* ── Big opening quote ───────────────────────────────────────── */
+.t-quote {
+  position: absolute;
+  top: 0.5rem;
+  left: 1.25rem;
+  font-size: 4.5rem;
+  line-height: 1;
+  color: $buttonColor;
+  opacity: 0.18;
+  font-family: Georgia, serif;
+  user-select: none;
+}
+
+/* ── Text ────────────────────────────────────────────────────── */
+.t-text {
+  font-size: 14px;
+  line-height: 1.65;
+  color: $cardSubtitle;
+  margin: 0 0 1.25rem;
+  flex: 1;
+}
+
+.t-text.dark {
+  color: rgba(255, 255, 255, 0.65);
+}
+
+/* ── Footer row ──────────────────────────────────────────────── */
+.t-footer {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  border-top: 1px solid $lightBorder1;
+  padding-top: 1rem;
+}
+
+.t-card.dark .t-footer {
+  border-color: rgba(255, 255, 255, 0.08);
+}
+
+.t-avatar {
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  background: $buttonColor;
+  color: #fff;
+  font-size: 15px;
+  font-weight: 700;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.t-name {
+  font-size: 14px;
+  font-weight: 700;
+  color: $titleColor;
+  display: block;
+  line-height: 1.2;
+}
+
+.t-name.dark {
+  color: $textColorDark;
+}
+
+.t-meta {
+  display: flex;
+  flex-direction: column;
+  gap: 0.15rem;
+  min-width: 0;
+  flex: 1;
+}
+
+.t-role {
+  display: block;
+  font-size: 13px;
+  line-height: 1.35;
+  color: $cardSubtitle;
+  word-break: break-word;
+}
+
+.t-role.dark {
+  color: rgba(255, 255, 255, 0.72);
+}
+
+.t-source {
+  font-size: 12px;
+  font-weight: 600;
+  color: $buttonColor;
+  text-decoration: none;
+  white-space: nowrap;
+  opacity: 0.8;
+  transition: opacity 0.15s;
+
+  &:hover {
+    opacity: 1;
+    text-decoration: underline;
+  }
+}
+
+.t-source.dark {
+  color: lighten($buttonHover, 15%);
+}
+
+/* ── Responsive ──────────────────────────────────────────────── */
+@media (max-width: 1380px) {
+  .testimonials-heading {
+    font-size: 32px;
+  }
+}
+
+@media (max-width: 768px) {
+  .testimonials-heading {
+    font-size: 30px;
+    text-align: center;
+  }
+
+  .testimonials-section {
+    padding: 5px 10px 1.5rem;
+  }
+}
